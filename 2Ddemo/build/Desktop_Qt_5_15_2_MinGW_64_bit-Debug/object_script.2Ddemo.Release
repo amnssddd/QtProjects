@@ -1,0 +1,13 @@
+release/boss.o
+release/bullet.o
+release/enemy.o
+release/heart.o
+release/hero.o
+release/main.o
+release/mainscene.o
+release/mainwindow.o
+release/map.o
+release/qrc_res.o
+release/moc_boss.o
+release/moc_mainscene.o
+release/moc_mainwindow.o

@@ -1,0 +1,11 @@
+debug/boss.o
+debug/bullet.o
+debug/enemy.o
+debug/heart.o
+debug/hero.o
+debug/main.o
+debug/mainscene.o
+debug/map.o
+debug/qrc_res.o
+debug/moc_boss.o
+debug/moc_mainscene.o

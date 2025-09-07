@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/">
+        <file>angryStar.png</file>
+        <file>shi.png</file>
+        <file>myStar.png</file>
+    </qresource>
+</RCC>

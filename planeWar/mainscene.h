@@ -1,0 +1,69 @@
+#ifndef MAINSCENE_H
+#define MAINSCENE_H
+
+#include <QWidget>
+#include <QTimer>
+#include "map.h"
+#include "heroplane.h"
+#include "bullet.h"
+#include "enemyplane.h"
+#include "bomb.h"
+
+class MainScene : public QWidget
+{
+    Q_OBJECT
+
+public:
+    MainScene(QWidget *parent = nullptr);
+    ~MainScene();
+
+    //初始化场景
+    void initScene();
+
+    //启动游戏
+    void playGame();
+
+    //更新游戏中所有元素的坐标
+    void updatePosition();
+
+    //绘制到屏幕中     函数名称不可更改
+    void paintEvent(QPaintEvent *);
+
+    //重写鼠标移动事件  函数名称不可更改
+    void mouseMoveEvent(QMouseEvent *);
+
+    //敌机出场
+    void enemyToScene();
+
+    //碰撞检测
+    void collisionDetection();
+
+    //敌机数组
+    EnemyPlane m_enemys[ENEMY_NUM];
+
+    //敌机出场间隔记录
+    int m_recorder;
+
+    //地图对象
+    Map m_map;
+
+    //飞机对象
+    HeroPlane m_hero;
+
+    //定时器
+    QTimer m_Timer;
+
+    //爆炸数组
+    Bomb m_bombs[BOMB_NUM];
+
+    //子弹对象
+    Bullet temp_Bullet;
+
+    // 当前血量
+    int m_currentHealth;
+
+    // 当前分数
+    int m_score;
+
+};
+#endif // MAINSCENE_H

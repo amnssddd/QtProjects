@@ -1,0 +1,16 @@
+<RCC>
+    <qresource prefix="/">
+        <file>res/background.png</file>
+        <file>res/bullet.png</file>
+        <file>res/heart.png</file>
+        <file>res/hero_bullet.png</file>
+        <file>res/boss.png</file>
+        <file>res/magic.png</file>
+        <file>res/redLaser.png</file>
+        <file>res/bossBullet.png</file>
+        <file>res/hero.png</file>
+        <file>res/iceThorn.png</file>
+        <file>res/healing.png</file>
+        <file>res/buttonBG.png</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,15 @@
+<RCC>
+    <qresource prefix="/">
+        <file>res/back.png</file>
+        <file>res/floderOpen.png</file>
+        <file>res/music.png</file>
+        <file>res/muteSound.png</file>
+        <file>res/next.png</file>
+        <file>res/pause.png</file>
+        <file>res/random.png</file>
+        <file>res/slider.png</file>
+        <file>res/sound.png</file>
+        <file>res/start.png</file>
+        <file>res/musicPlayer.png</file>
+    </qresource>
+</RCC>
